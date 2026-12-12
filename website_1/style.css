@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    padding: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    color: #a5a5b0;
+    font-size: 14px;
+    font-weight: normal;
+    text-align: left;
+    padding: 15px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+td {
+    padding: 18px 15px;
+    font-size: 14px;
+    color: #292929;
+    border-bottom: 1px solid #eeeeee;
+}
+
+tr {
+    height: 62px;
+}
+
+/* Active */
+
+#a {
+    background: #b8f1df;
+    color: #009b78;
+    border: 1px solid #00c99a;
+    padding: 5px 16px;
+    border-radius: 5px;
+}
+
+#d {
+    background: #b8f1df;
+    color: #009b78;
+    border: 1px solid #00c99a;
+    padding: 5px 16px;
+    border-radius: 5px;
+}
+
+#e {
+    background: #b8f1df;
+    color: #009b78;
+    border: 1px solid #00c99a;
+    padding: 5px 16px;
+    border-radius: 5px;
+}
+
+#f {
+    background: #b8f1df;
+    color: #009b78;
+    border: 1px solid #00c99a;
+    padding: 5px 16px;
+    border-radius: 5px;
+}
+
+#g {
+    background: #b8f1df;
+    color: #009b78;
+    border: 1px solid #00c99a;
+    padding: 5px 16px;
+    border-radius: 5px;
+}
+
+/* Inactive */
+
+#b {
+    background: #ffd0d0;
+    color: red;
+    border: 1px solid red;
+    padding: 5px 16px;
+    border-radius: 5px;
+}
+
+#c {
+    background: #ffd0d0;
+    color: red;
+    border: 1px solid red;
+    padding: 5px 16px;
+    border-radius: 5px;
+}
+
+#h {
+    background: #ffd0d0;
+    color: red;
+    border: 1px solid red;
+    padding: 5px 16px;
+    border-radius: 5px;
+}
